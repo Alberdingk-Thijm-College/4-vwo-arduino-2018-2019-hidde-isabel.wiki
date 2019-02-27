@@ -1,1 +1,1 @@
-uitleg van code, moet nog gedaan worden :)
+uitleg van code met pinout, moet nog gedaan worden :)
