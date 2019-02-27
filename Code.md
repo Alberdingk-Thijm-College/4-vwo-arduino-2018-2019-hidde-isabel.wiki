@@ -1,0 +1,1 @@
+uitleg van code, moet nog gedaan worden :)
