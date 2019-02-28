@@ -1,1 +1,7 @@
-uitleg van code met pinout, moet nog gedaan worden :)
+# Basisopdracht
+
+# Voetganger-opdracht
+
+# Buslijn
+
+# Extra opdracht
