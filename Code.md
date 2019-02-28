@@ -1,7 +1,4 @@
-** Basisopdracht**
-
-** Voetganger-opdracht**
-
-** Buslijn**
-
-** Extra opdracht**
+**Basisopdracht**
+**Voetganger-opdracht**
+**Buslijn**
+**Extra opdracht**
