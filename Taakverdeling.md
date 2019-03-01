@@ -2,14 +2,14 @@
 
 Voornamelijk door Hidde met hulp van Isabel en suggesties van Maya
 
-**Wiki **
+**Wiki**
 
 Door Isabel
 
-**Pinout **
+**Pinout**
 
 Door Hidde
 
-**Issues en taakverdeling **
+**Issues en Taakverdeling**
 
 Door Hidde en Isabel
