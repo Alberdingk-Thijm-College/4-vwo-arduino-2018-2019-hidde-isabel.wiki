@@ -11,7 +11,7 @@ Deze situatie op de Arduino ziet er hetzelfde uit als in die van de basisopdrach
 
 **Buslijn**
 
-De buslijn situatie heeft evenals de basisopdracht vier rode en vier groene LED lampjes op het bord. De buslijn heeft er wel een knop bij die aangeeft dat de bus er aan komt. De code start met 'int remember=0', 'int RoadA = 13' en 'int RoadB = 7'. 'Int RoadA = 13' geeft aan dat de term RoadA instructies geeft voor de verbindingen op nummer 13. Dit geld ook voor 'int roadB = 7', de instructies van RoadB worden uitgevoerd op nummer 7. Naast de 'int RoadA = 13' en 'int RoadB = 7' komt de rest van de code bijna volledig overeen met de code van de voetganger-opdracht. De buslijn heeft in de code bij 'if', in plaats van wat bij de code van de voetganger-opdracht staat, instructies staan om het stoplicht dat behoord tot RoadA groen te laten worden. Nummer 8 wordt 'High' en nummer 1 wordt 'Low'. 
+De buslijnsituatie heeft evenals de basisopdracht vier rode en vier groene LED lampjes op het bord. De buslijn bevat echter ook nog een knop die aangeeft dat de bus eraan komt. De code start met 'int remember=0', 'int RoadA = 13' en 'int RoadB = 7'. 'Int RoadA = 13' geeft aan dat de term RoadA instructies geeft voor de verbindingen op pin 13. Dit geldt ook voor 'int roadB = 7': de instructies van RoadB worden uitgevoerd op pin 7. Naast de 'int RoadA = 13' en 'int RoadB = 7' komt de rest van de code bijna volledig overeen met de code van de voetganger-opdracht. De buslijn heeft in de code bij 'if', in plaats van wat bij de code van de voetganger-opdracht staat, instructies staan om het stoplicht dat behoort tot RoadA groen te laten worden. Pin 8 wordt 'High' en pin 1 wordt 'Low'. 
 
 **Extra opdracht**
 
