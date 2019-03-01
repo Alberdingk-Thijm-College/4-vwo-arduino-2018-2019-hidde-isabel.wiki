@@ -19,6 +19,6 @@ Deze opdracht is bij de 'void setup' gelijk aan die van de voetganger-opdracht. 
 
 **Pinout:**
 
-Op de pinout is te zien dat er tien lampjes bevestigt zijn. Elk lampje is via een kabeltje bevestigt aan een nummer op de Arduino. Bij elk lampje is een weerstand bevestigt. Deze weerstand wordt weer via een kabeltje bevestigd aan de 'ground' dit zorgt er voor dat de stroomkring compleet is.
+Op de pinout is te zien dat er tien lampjes bevestigd zijn. Elk lampje is via een kabeltje bevestigd aan een pin op de Arduino. Bij elk lampje is een weerstand bevestigd. Deze weerstand wordt weer via een kabeltje bevestigd aan de 'ground'. Dit zorgt ervoor dat de stroomkring compleet is.
 
 ![](https://user-images.githubusercontent.com/45872098/53660682-b7d08800-3c5e-11e9-94dd-3f1b11a015c1.png)
