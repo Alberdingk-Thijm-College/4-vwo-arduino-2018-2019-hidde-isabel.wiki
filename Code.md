@@ -15,7 +15,7 @@ De buslijnsituatie heeft evenals de basisopdracht vier rode en vier groene LED l
 
 **Extra opdracht**
 
-Deze opdracht is bij de 'void setup' gelijk aan die van de voetganger-opdracht. Wanneer de ambulance aan komt, dit wordt aangegeven doormiddel van een knop die verbonden zit met nummer 13. Wanneer deze knop wordt ingedrukt worden de lampjes op nummer 1, 2, 3, 4 en 5 rood en de lampjes op nummer 8, 9, 10, 11 en 12 gaan uit. Dit wordt voor aan weer aangegeven met 'High' en voor uit aangegeven met 'Low'. Dit wordt weer aangegeven met 'if'. De 'if' geeft in dit geval aan wat moet gebeuren wanneer de knop wordt ingedrukt.
+Deze opdracht is bij de 'void setup' gelijk aan die van de voetganger-opdracht. Wanneer de ambulance eraan komt, wordt dit aangegeven met een knop die verbonden is met pin 13. Wanneer deze knop wordt ingedrukt gaan de lampjes op pins 1, 2, 3, 4 en 5 aan en de lampjes op nummer 8, 9, 10, 11 en 12 uit. Aan en uit wordt aangegeven met 'High' voor aan en met 'Low' voor uit. De 'if' geeft in dit geval aan wat moet gebeuren wanneer de knop wordt ingedrukt. 
 
 **Pinout:**
 
